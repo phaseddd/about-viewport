@@ -1,2 +1,2 @@
 # about-viewport
-A research project on AI agents' viewport perception in web browsing.
+Research on AI agents' viewport — the perceptual boundary through which agents see, navigate, and interact with digital environments.
